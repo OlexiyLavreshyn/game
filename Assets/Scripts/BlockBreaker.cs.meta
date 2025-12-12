@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: af73a6c9fb1627643a2e8a15e5037a66
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - obstacleTilemap: {instanceID: 0}
+  - groundTilemap: {instanceID: 0}
+  - stoneTile: {fileID: 11400000, guid: c181483017bb8e443875f425770fb541, type: 2}
+  - grassTile: {fileID: 11400000, guid: 4b9f8fa377008694f987a6e03566a16b, type: 2}
+  - tunnelTile: {fileID: 11400000, guid: 6343afde3940db34eb9b148726795e03, type: 2}
+  - digAreaGenerator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
